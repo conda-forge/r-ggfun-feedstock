@@ -1,4 +1,4 @@
-{% set version = "0.2.2" %}
+{% set version = "0.2.3" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/ggfun_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/ggfun/ggfun_{{ version }}.tar.gz
-  sha256: 46cc6162ff9683d9d43e495b7f145231e35a7af1602b45884ab7da045e823385
+  sha256: da556acaf8bbcdd87c4f1eef4f8e94c2eaf524a3ff1f9b0d4ffee2b4b8ff683b
 
 build:
   number: 0
