@@ -3,7 +3,7 @@
 
 package:
   name: r-ggfun
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: da556acaf8bbcdd87c4f1eef4f8e94c2eaf524a3ff1f9b0d4ffee2b4b8ff683b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
